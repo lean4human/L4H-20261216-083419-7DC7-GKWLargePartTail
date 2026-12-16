@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Coverages above the class size cannot occur.",
+      "clause": "subcube-18",
+      "conclusion": "The share of the tail is at most the printed exponential.",
+      "definitions": "The sum runs from the rounded threshold to the class size.",
+      "dependencies": "Uses finite sums and the ceiling function.",
+      "hypotheses": "Only a large dimension is assumed in the target.",
+      "nonvacuity": "The number of all partitions is positive.",
+      "quantifiers": "The threshold constant and the rate come before the dimension.",
+      "scope_and_credit": "The credit to Guo, Kuang and Wang matches the edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0ee5fcfc5a34c7dd0cbbcaded2b9fb1f9a4940af95149666cd62e0466e64f01f",
+  "repository": "lean4human/L4H-20261216-083419-7DC7-GKWLargePartTail",
+  "reviewer_operation": "site-review-144RBSbJlxudMoeqNqo01riHyNniJ2Vyh5oYecDGEc0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The lemma bounds the share of partitions with large coverage by parts of dimension at least three. The target asks for a threshold constant and a positive rate such that for all large dimensions the sum over all coverages from the rounded threshold on is at most the printed exponential.",
+  "source_digest": "3c5fe0cd4bff77daf6e4576d410793b73a1e10d24cd122a14e484d320e0d40b5",
+  "target_id": "proposition"
+}
