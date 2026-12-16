@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "3e07271e915be57ae84a3283c456fd753c3159dc97859c0256ac5312df988f63",
-      "source": {
-        "revision": "61f7bdebd0177b18edbc724d9eb2eb63467094dc",
-        "path": "README.md",
-        "sha256": "3c5fe0cd4bff77daf6e4576d410793b73a1e10d24cd122a14e484d320e0d40b5",
-        "authors": [
-          "Manting Guo",
-          "Peiru Kuang",
-          "Yan Wang"
-        ],
-        "locator": "p. 16, Lemma 6.1",
-        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
-      },
       "reading": {
         "en": {
           "statement": "There are constants $K,c>0$ such that for all large $d$, putting $x=nd^{-1/4}$ gives $\\sum_{T\\ge\\lceil Kx\\rceil} f(d;T)/f(d)\\le\\exp(-cx)$.",
@@ -37,7 +23,45 @@
           "title": "较高维子立方体覆盖量的指数尾界",
           "value": "该尾界限制高维部件的典型覆盖量。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The ceiling is a natural number and the sum stops at one parity class size.",
+        "correspondence": {
+          "conclusion": "There are constants $K,c>0$ such that for all large $d$, putting $x=nd^{-1/4}$ gives $\\sum_{T\\ge\\lceil Kx\\rceil} f(d;T)/f(d)\\le\\exp(-cx)$.",
+          "correspondence": "The finite interval contains all feasible tail indices. The positive exponential rate is uniform in dimension.",
+          "definitions": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+          "hypotheses": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+          "reviewer": "site-review-144RBSbJlxudMoeqNqo01riHyNniJ2Vyh5oYecDGEc0",
+          "scope": "p. 16, Lemma 6.1",
+          "source_statement": "Lemma 6.1 . There is an absolute constant K>0 such that, for T_{0}=\\lceil Knd^{-1/4}\\rceil , \\frac{1}{f(d)}\\sum_{T\\geq T_{0}}f(d;T)\\leq\\exp\\bigl(-\\Omega(nd^{-1/4})\\bigr). (6.1)"
+        },
+        "dependencies": "Mathlib, finite sets and real arithmetic. All paper-specific definitions appear above the target.",
+        "domains": "A subcube of the binary cube fixes some coordinates. Its dimension counts the free coordinates. Put $n=2^{d-1}$. Write $f_D(d)$ for the number of partitions with dimensions in $D$, a single index for one allowed dimension and no index for unrestricted dimensions. Parity means parity of the coordinate sum. In $f(d;T)$, parts of dimension at least three cover exactly $T$ vertices of each parity.",
+        "evidence": {
+          "audit_sha256": "2962bb1718c08d0cc8fa0fcdef5363c3d49a0fe2e4f9e5ccd3765e1fbedf9464",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0ee5fcfc5a34c7dd0cbbcaded2b9fb1f9a4940af95149666cd62e0466e64f01f"
+        },
+        "nonvacuity": "The full count is positive by the singleton partition.",
+        "preparer": "site-publication-61f7bdebd0177b18edbc724d9eb2eb63467094dc",
+        "reviewer": "site-review-144RBSbJlxudMoeqNqo01riHyNniJ2Vyh5oYecDGEc0",
+        "source_sha256": "3c5fe0cd4bff77daf6e4576d410793b73a1e10d24cd122a14e484d320e0d40b5",
+        "target_digest": "3e07271e915be57ae84a3283c456fd753c3159dc97859c0256ac5312df988f63"
+      },
+      "source": {
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 16, Lemma 6.1",
+        "path": "README.md",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition.",
+        "revision": "61f7bdebd0177b18edbc724d9eb2eb63467094dc",
+        "sha256": "3c5fe0cd4bff77daf6e4576d410793b73a1e10d24cd122a14e484d320e0d40b5"
+      },
+      "state": "ready",
+      "target_digest": "3e07271e915be57ae84a3283c456fd753c3159dc97859c0256ac5312df988f63"
     }
   }
 }
