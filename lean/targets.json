@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-083419-7DC7-GKWLargePartTail",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3e07271e915be57ae84a3283c456fd753c3159dc97859c0256ac5312df988f63",
+      "source": {
+        "revision": "61f7bdebd0177b18edbc724d9eb2eb63467094dc",
+        "path": "README.md",
+        "sha256": "3c5fe0cd4bff77daf6e4576d410793b73a1e10d24cd122a14e484d320e0d40b5",
+        "authors": [
+          "Manting Guo",
+          "Peiru Kuang",
+          "Yan Wang"
+        ],
+        "locator": "p. 16, Lemma 6.1",
+        "prior_credit": "Guo, Kuang and Wang give the proof in the cited edition."
+      },
+      "reading": {
+        "en": {
+          "statement": "There are constants $K,c>0$ such that for all large $d$, putting $x=nd^{-1/4}$ gives $\\sum_{T\\ge\\lceil Kx\\rceil} f(d;T)/f(d)\\le\\exp(-cx)$.",
+          "title": "Exponential tail for coverage by larger subcubes",
+          "value": "The tail bound limits the typical coverage of larger parts."
+        },
+        "zh": {
+          "statement": "存在常数 $K,c>0$，当 $d$ 充分大时，令 $x=nd^{-1/4}$，则 $\\sum_{T\\ge\\lceil Kx\\rceil} f(d;T)/f(d)\\le\\exp(-cx)$。",
+          "title": "较高维子立方体覆盖量的指数尾界",
+          "value": "该尾界限制高维部件的典型覆盖量。"
+        }
+      }
+    }
+  }
 }
